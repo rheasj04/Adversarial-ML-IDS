@@ -1,2 +1,4 @@
 # Adversarial-ML-IDS
-Prototype based on Adversarial Machine Learning in Intrusion Detection Systems
+
+This repo uses adversarial attacks on ML-based IDS and implements defenses—adversarial training, feature squeezing, ensembles, anomaly detection—using datasets like NSL-KDD and CICIDS-2017 to assess robustness.
+
